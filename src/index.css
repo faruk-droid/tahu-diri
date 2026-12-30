@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@font-face { font-family: 'Brawler:Bold'; src: url('https://static.figma.com/font/Brawler-Bold_1') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Bricolage Grotesque:Bold'; src: url('https://static.figma.com/font/BricolageGrotesque_opsz_wdth_wght__1') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Bricolage Grotesque:SemiBold'; src: url('https://static.figma.com/font/BricolageGrotesque_opsz_wdth_wght__1') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Candal:Regular'; src: url('https://static.figma.com/font/Candal_1') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins:Regular'; src: url('https://static.figma.com/font/Poppins-Regular_6') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Red Hat Mono:SemiBold'; src: url('https://static.figma.com/font/RedHatMono_wght__3') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Red Hat Mono:Bold'; src: url('https://static.figma.com/font/RedHatMono_wght__3') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Red Hat Mono:Medium'; src: url('https://static.figma.com/font/RedHatMono_wght__3') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Spectral SC:Bold'; src: url('https://static.figma.com/font/SpectralSC-Bold_2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Spectral SC:SemiBold'; src: url('https://static.figma.com/font/SpectralSC-SemiBold_2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Spline Sans:Regular'; src: url('https://static.figma.com/font/SplineSans_wght__2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Spline Sans:Medium'; src: url('https://static.figma.com/font/SplineSans_wght__2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Spline Sans:SemiBold'; src: url('https://static.figma.com/font/SplineSans_wght__2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Spicy Rice:Regular'; src: url('https://static.figma.com/font/SpicyRice-Regular_1') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+
+@theme {
+  --color-ink: #1c1c19;
+  --color-copy: #4f453e;
+  --color-cocoa: #322011;
+  --color-peach: #ffe9d2;
+  --color-gold: #ffb756;
+  --color-blush: #ffdbcb;
+  --color-spice: #9e4300;
+  --color-sand: #f6f3ee;
+  --color-paper: #fcf9f4;
+  --color-line: #d2c4bb;
+  --font-body: 'Spline Sans:Regular', sans-serif;
+  --font-label: 'Spline Sans:SemiBold', sans-serif;
+  --font-medium-face: 'Spline Sans:Medium', sans-serif;
+  --font-display: 'Candal:Regular', sans-serif;
+  --font-serif-title: 'Brawler:Bold', Georgia, serif;
+  --font-intro: 'Poppins:Regular', sans-serif;
+  --font-card: 'Bricolage Grotesque:SemiBold', sans-serif;
+  --font-strong: 'Bricolage Grotesque:Bold', sans-serif;
+  --font-tag: 'Spectral SC:Bold', Georgia, serif;
+  --font-tag-secondary: 'Spectral SC:SemiBold', Georgia, serif;
+  --font-tagline: 'Spicy Rice:Regular', Georgia, serif;
+  --font-price: 'Red Hat Mono:SemiBold', monospace;
+  --font-price-bold: 'Red Hat Mono:Bold', monospace;
+  --font-price-medium: 'Red Hat Mono:Medium', monospace;
+  --animate-dissolve: dissolve 300ms ease-out;
+  --animate-dissolve-slow: dissolve 900ms ease-out;
+  --animate-dissolve-dialog: dissolve 300ms ease-in-out;
+  @keyframes dissolve { from { opacity: 0; } to { opacity: 1; } }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--color-peach);
+    color: var(--color-ink);
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
